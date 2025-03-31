@@ -390,7 +390,7 @@ const PatientSignUp = () => {
           <Grid item>
             <Typography variant="body2">
               Already have an account?{' '}
-              <Link href="/patient/login" variant="body2" sx={{ color: '#1E5DA9' }}>
+              <Link href="/patient/signin" variant="body2" sx={{ color: '#1E5DA9' }}>
                 Sign in
               </Link>
             </Typography>
