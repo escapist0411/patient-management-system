@@ -96,5 +96,4 @@ const Prescriptions = () => {
     </div>
   );
 };
-};
 export default Prescription;
